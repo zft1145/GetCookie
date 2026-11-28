@@ -1,11 +1,11 @@
-# 你的 Worker 名称
-name = "cookiew"
-# 你的 Worker 入口文件
-main = "worker.js" 
+# Worker 名称（需与 Cloudflare 项目名一致）
+name = "getcookie"
+# Worker 入口文件
+main = "worker.js"
 # 兼容日期
 compatibility_date = "2024-01-01"
 
-# --- KV 命名空间绑定 ---
+# --- KV 命名空间绑定（本代理不依赖 KV，保留以便扩展）---
 [[kv_namespaces]]
-binding = "4399kv"  # 绑定名，必须和代码里 env['4399kv'] 保持一致
-id = "57ca2c79cdd44cc0a230c6f8bd8fa404"  # 你的 KV 命名空间 ID
+binding = "4399kv"
+id = "57ca2c79cdd44cc0a230c6f8bd8fa404"
